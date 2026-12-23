@@ -30,7 +30,7 @@ const EASE_OUT: [number, number, number, number] = [0.25, 1, 0.5, 1];
 
 const FooterPlumPhone = ({
   phone = "+34 938 11 42 00",
-  email = "stay@villasolenne.es",
+  email = "audrintanti@live.com",
   address = ["Malta"],
   columns = defaultColumns,
   legal = "Villa Solenne. All rights reserved.",
