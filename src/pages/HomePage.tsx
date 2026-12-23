@@ -29,31 +29,31 @@ export default function HomePage() {
           }}
           trailImages={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/sizzling-steak-dinner-presentation_23-2151950817.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/sizzling-steak-dinner-presentation_23-2151950817.jpg?_wi=1",
               imageAlt: "sizzling steak"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/assortment-gourmet-mini-tarts-with-various-toppings_84443-87326.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/assortment-gourmet-mini-tarts-with-various-toppings_84443-87326.jpg?_wi=1",
               imageAlt: "gourmet mini tarts"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/baking-delicious-pizza-with-wood-fired-oven_23-2150134253.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/baking-delicious-pizza-with-wood-fired-oven_23-2150134253.jpg?_wi=1",
               imageAlt: "wood-fired pizza"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-delicious-tacos-with-avocado_23-2152026865.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-delicious-tacos-with-avocado_23-2152026865.jpg?_wi=1",
               imageAlt: "delicious tacos"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/fettuccine-pasta-with-black-truffle-slices-dark-marble-background_84443-94449.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/fettuccine-pasta-with-black-truffle-slices-dark-marble-background_84443-94449.jpg?_wi=1",
               imageAlt: "truffle pasta"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/salmon-sushi_74190-2646.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/salmon-sushi_74190-2646.jpg?_wi=1",
               imageAlt: "salmon sushi"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/fried-meatball-with-topped-with-white-cheese-with-herbs_141793-1185.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/fried-meatball-with-topped-with-white-cheese-with-herbs_141793-1185.jpg?_wi=1",
               imageAlt: "gourmet meatball"
             }
           ]}
@@ -69,7 +69,7 @@ export default function HomePage() {
           note="Honest expert reviews"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/fried-meatball-with-topped-with-white-cheese-with-herbs_141793-1185.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/fried-meatball-with-topped-with-white-cheese-with-herbs_141793-1185.jpg?_wi=2",
               imageAlt: "fried meatball with topped with white cheese with herbs"
             },
             {
@@ -92,25 +92,25 @@ export default function HomePage() {
             {
               title: "Classic Steakhouse",
               description: "Prime cuts and aged steaks reviewed for tenderness and flavor.",
-              imageSrc: "https://img.b2bpic.net/free-photo/sizzling-steak-dinner-presentation_23-2151950817.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/sizzling-steak-dinner-presentation_23-2151950817.jpg?_wi=2",
               imageAlt: "sizzling steak on white plate"
             },
             {
               title: "French Patisserie",
               description: "Artisanal pastries and delicate tarts scored on texture and taste.",
-              imageSrc: "https://img.b2bpic.net/free-photo/assortment-gourmet-mini-tarts-with-various-toppings_84443-87326.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/assortment-gourmet-mini-tarts-with-various-toppings_84443-87326.jpg?_wi=2",
               imageAlt: "gourmet mini tarts with toppings"
             },
             {
               title: "Artisan Pizzeria",
               description: "Wood-fired sourdough pizzas judged on crust and topping balance.",
-              imageSrc: "https://img.b2bpic.net/free-photo/baking-delicious-pizza-with-wood-fired-oven_23-2150134253.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/baking-delicious-pizza-with-wood-fired-oven_23-2150134253.jpg?_wi=2",
               imageAlt: "pizza baking in wood oven"
             },
             {
               title: "Authentic Tacos",
               description: "Street-style tacos assessed for salsa freshness and handmade tortillas.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-delicious-tacos-with-avocado_23-2152026865.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-delicious-tacos-with-avocado_23-2152026865.jpg?_wi=2",
               imageAlt: "beef tacos with avocado slices"
             }
           ]}
@@ -173,7 +173,7 @@ export default function HomePage() {
                   value: "Cozy Bistro"
                 }
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/fettuccine-pasta-with-black-truffle-slices-dark-marble-background_84443-94449.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/fettuccine-pasta-with-black-truffle-slices-dark-marble-background_84443-94449.jpg?_wi=2",
               imageAlt: "Fettuccine pasta with black truffle slices on a dark marble background",
               cta: {
                 text: "Read review",
@@ -199,7 +199,7 @@ export default function HomePage() {
                   value: "Modern Bar"
                 }
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/salmon-sushi_74190-2646.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/salmon-sushi_74190-2646.jpg?_wi=2",
               imageAlt: "Salmon sushi",
               cta: {
                 text: "Read review",
