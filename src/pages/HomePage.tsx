@@ -21,7 +21,7 @@ export default function HomePage() {
             "Chef Tables",
             "Street Eats"
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/luxury-sushi-platter_23-2151942430.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/luxury-sushi-platter_23-2151942430.jpg?_wi=1"
           imageAlt="platter of luxury sushi"
           cta={{
             text: "Discover Eats",
@@ -56,7 +56,7 @@ export default function HomePage() {
             {
               title: "Modern Fusion",
               description: "Innovative culinary creations evaluated by expert food critics.",
-              imageSrc: "https://img.b2bpic.net/free-photo/luxury-sushi-platter_23-2151942430.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/luxury-sushi-platter_23-2151942430.jpg?_wi=2",
               imageAlt: "platter of luxury sushi"
             },
             {
