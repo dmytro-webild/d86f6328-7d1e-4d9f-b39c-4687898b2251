@@ -21,7 +21,6 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterPlumPhone
           brand="ReviewEats"
-          phone="+1 (415) 890-2143"
           email="audrintanti@live.com"
           address={[
             "Malta"

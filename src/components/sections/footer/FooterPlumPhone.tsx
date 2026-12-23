@@ -29,7 +29,7 @@ const defaultColumns: FooterColumn[] = [
 const EASE_OUT: [number, number, number, number] = [0.25, 1, 0.5, 1];
 
 const FooterPlumPhone = ({
-  phone = "+34 938 11 42 00",
+  phone,
   email = "audrintanti@live.com",
   address = ["Malta"],
   columns = defaultColumns,
@@ -60,18 +60,20 @@ const FooterPlumPhone = ({
             <p className="mt-6 text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] opacity-70">{brand}</p>
           </>
         )}
-        <motion.div initial={reduce ? false : "hidden"} whileInView="show" viewport={{ once: true, amount: 0.3 }} className="mt-[clamp(2rem,5vw,4rem)] overflow-hidden pb-[0.06em]">
-          <motion.a
-            href={`tel:${phone.replace(/[^\d+]/g, "")}`}
-            variants={{ hidden: { y: "105%" }, show: { y: "0%", transition: { duration: 1.2, ease: EASE_OUT } } }}
-            className="block text-balance text-[length:min(var(--text-display),11vw)] uppercase leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
-          >
-            {phone}
-          </motion.a>
-        </motion.div>
+        {phone && (
+          <motion.div initial={reduce ? false : "hidden"} whileInView="show" viewport={{ once: true, amount: 0.3 }} className="mt-[clamp(2rem,5vw,4rem)] overflow-hidden pb-[0.06em]">
+            <motion.a
+              href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+              variants={{ hidden: { y: "105%" }, show: { y: "0%", transition: { duration: 1.2, ease: EASE_OUT } } }}
+              className="block text-balance text-[length:min(var(--text-display),11vw)] uppercase leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
+            >
+              {phone}
+            </motion.a>
+          </motion.div>
+        )}
         {email && (
-          <a href={`mailto:${email}`} className="btn-link mt-[clamp(1.5rem,3vw,2.5rem)] [overflow-wrap:anywhere]">
-            {email}
+          <a href={`mailto:${email.toLowerCase()}`} className="btn-link mt-[clamp(1.5rem,3vw,2.5rem)] [overflow-wrap:anywhere]">
+            {email.toLowerCase()}
           </a>
         )}
         {address.length > 0 && (

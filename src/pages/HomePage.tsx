@@ -130,7 +130,7 @@ export default function HomePage() {
           items={[
             {
               name: "Gourmet Haven",
-              price: "$$$",
+              price: "€€€",
               period: "per person",
               description: "A blend of rich flavors and modern style.",
               specs: [
@@ -156,7 +156,7 @@ export default function HomePage() {
             },
             {
               name: "Pasta Dreams",
-              price: "$$",
+              price: "€€",
               period: "per person",
               description: "Authentic handmade pasta crafted with herbs.",
               specs: [
@@ -182,7 +182,7 @@ export default function HomePage() {
             },
             {
               name: "Sushi Artistry",
-              price: "$$$",
+              price: "€€€",
               period: "per person",
               description: "Fresh sushi and raw seafood made by top chefs.",
               specs: [
