@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { useImageReady, usePreloadImages } from "@/components/kit/kitMotion";
 import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
@@ -17,6 +17,7 @@ type AboutArchCurveProps = {
   placeTitle?: string;
   description?: string;
   note?: string;
+  italicText?: ReactNode;
   items?: Slide[];
   className?: string;
 };
@@ -31,6 +32,7 @@ const AboutArchCurve = ({
   placeTitle = "By the sea",
   description = "A small house on the Ribera, two minutes from the beach and the lanes of old Sitges, with Barcelona forty minutes up the coast.",
   note = "A house, not a hotel",
+  italicText,
   items = [
     { imageSrc: px(9500327), imageAlt: "Bay with white houses and boats" },
     { imageSrc: px(31711941), imageAlt: "White terraces above the sea" },
@@ -197,6 +199,17 @@ const AboutArchCurve = ({
             className="mt-6 text-center text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)]"
           >
             {note}
+          </motion.p>
+        )}
+        {italicText && (
+          <motion.p
+            initial={reduce ? false : { opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.4 }}
+            transition={{ duration: 0.8, delay: 0.3 }}
+            className="mt-6 max-w-[38rem] text-balance text-center text-[length:var(--text-body)] italic leading-[1.65] opacity-90"
+          >
+            {italicText}
           </motion.p>
         )}
       </div>
