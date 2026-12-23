@@ -65,17 +65,8 @@ export default function HomePage() {
           title="Culinary Excellence"
           label="About Our Mission"
           placeTitle="REVIEW EATS"
-          description="At ReviewEats, we believe every meal tells a story. Our team of food enthusiasts visits hidden gems and favorites, providing honest reviews so you dine with confidence."
+          description="At ReviewEats, we believe every meal tells a story. Our small team of food enthusiasts visits hidden gems and favorites, providing honest reviews so you dine with confidence."
           note="Honest expert reviews"
-          italicText={
-            <>
-              In view that restaurants/cafeterias are mushrooming around Malta, this website provides a platform to objectively review websites on the basis of objective criteria and when applied, a score out of 100 is assigned. Thus, while providing a fair review, it also provides an opportunity to restaurant/cafeteria to improve on specific criteria where it scores low, in order to enhance its dining experience in a very competitive environment. So go ahead and send us an e-mail to{" "}
-              <a href="mailto:audrintanti@live.com" className="underline hover:opacity-80">
-                audrintanti@live.com
-              </a>
-              , indicating your interest to be reviewed by this mathematical and objective review!
-            </>
-          }
           items={[
             {
               imageSrc: "https://img.b2bpic.net/free-photo/fried-meatball-with-topped-with-white-cheese-with-herbs_141793-1185.jpg?_wi=2",
