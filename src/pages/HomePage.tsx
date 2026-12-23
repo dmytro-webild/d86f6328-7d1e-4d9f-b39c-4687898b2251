@@ -126,7 +126,7 @@ export default function HomePage() {
       <div id="pricing" data-webild-section="PricingFramedSlider" data-webild-section-id="PricingFramedSlider-1" data-section="pricing">
         <PricingFramedSlider
           title="Top Rated Spots"
-          script="picks"
+          script="from Audrin"
           items={[
             {
               name: "Gourmet Haven",
