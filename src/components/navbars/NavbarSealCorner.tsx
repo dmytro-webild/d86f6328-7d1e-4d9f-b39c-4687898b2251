@@ -38,19 +38,18 @@ const NavbarSealCorner = ({
 
   return (
     <>
-      <motion.nav
-        aria-label="Main"
+      <motion.div
         initial={reduce || !delay ? false : { opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay }}
-        className="pointer-events-none fixed inset-0 z-50 text-white mix-blend-difference"
+        className="pointer-events-none fixed inset-0 z-50 text-foreground"
       >
         <a href="#" aria-label={brand} className="pointer-events-auto absolute left-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] block size-[4.5rem]">
           {logoSrc ? (
             <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="size-full object-contain object-left" />
           ) : (
             <>
-              <svg viewBox="0 0 100 100" fill="none" className="absolute inset-0 size-full animate-[spin_30s_linear_infinite] motion-reduce:animate-none">
+              <svg viewBox="0 0 100 100" fill="none" className="absolute inset-0 size-full animate-[spin_30s_linear_infinite] motion-reduce:animate-none text-foreground">
                 <defs>
                   <path id={ringId} d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0" />
                 </defs>
@@ -60,7 +59,7 @@ const NavbarSealCorner = ({
                   </textPath>
                 </text>
               </svg>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1} className="absolute left-1/2 top-1/2 size-[1.25rem] -translate-x-1/2 -translate-y-1/2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1} className="absolute left-1/2 top-1/2 size-[1.25rem] -translate-x-1/2 -translate-y-1/2 text-foreground">
                 {[0, 45, 90, 135].map((deg) => (
                   <path key={deg} d="M12 1 V23" transform={`rotate(${deg} 12 12)`} />
                 ))}
@@ -69,7 +68,15 @@ const NavbarSealCorner = ({
             </>
           )}
         </a>
+      </motion.div>
 
+      <motion.nav
+        aria-label="Main"
+        initial={reduce || !delay ? false : { opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.8, delay }}
+        className="pointer-events-none fixed inset-0 z-50 text-white mix-blend-difference"
+      >
         <div className="pointer-events-auto absolute right-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex h-[4.5rem] items-center gap-[0.75rem]">
           {cta && (
             <a href={cta.href} className="flex h-[2.75rem] items-center whitespace-nowrap rounded-full border border-current px-[1.25rem] text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] transition-opacity duration-300 hover:opacity-70">
