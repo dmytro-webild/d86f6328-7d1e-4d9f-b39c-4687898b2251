@@ -24,8 +24,7 @@ export default function Layout() {
           phone="+1 (415) 890-2143"
           email="hello@revieweats.com"
           address={[
-            "742 Market Street, Suite 400",
-            "San Francisco, CA 94103"
+            "Malta"
           ]}
           columns={[
             {

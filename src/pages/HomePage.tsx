@@ -21,8 +21,8 @@ export default function HomePage() {
             "Chef Tables",
             "Street Eats"
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/luxury-sushi-platter_23-2151942430.jpg?_wi=1"
-          imageAlt="platter of luxury sushi"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Nrgy9ICTuFv0EfbFn5kAm3PXPd/uploaded-1798017101238-3t1hckwf.jpg"
+          imageAlt="Sesame-crusted tuna steak and side dishes at a seaside table in Malta"
           cta={{
             text: "Discover Eats",
             href: "#pricing"
@@ -86,8 +86,8 @@ export default function HomePage() {
             {
               title: "Modern Fusion",
               description: "Innovative culinary creations evaluated by expert food critics.",
-              imageSrc: "https://img.b2bpic.net/free-photo/luxury-sushi-platter_23-2151942430.jpg?_wi=2",
-              imageAlt: "platter of luxury sushi"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Nrgy9ICTuFv0EfbFn5kAm3PXPd/uploaded-1798017101238-3t1hckwf.jpg",
+              imageAlt: "Sesame-crusted tuna steak at a seaside restaurant in Malta"
             },
             {
               title: "Classic Steakhouse",
