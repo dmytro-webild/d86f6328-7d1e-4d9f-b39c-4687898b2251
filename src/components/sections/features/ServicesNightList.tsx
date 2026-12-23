@@ -13,7 +13,7 @@ type ServicesNightListProps = {
 const DEFAULT_ITEMS: Service[] = [
   {
     title: "Panoramic Fusion",
-    description: "Innovative culinary creations evaluated by expert food critics.",
+    description: "Panoramic culinary creations evaluated by expert food critics.",
     imageSrc: "https://img.b2bpic.net/free-photo/high-angle-shot-plate-with-sushi-its-ingredients-table_181624-21191.jpg",
     imageAlt: "High angle shot of a plate with sushi and its ingredients on a table",
   },

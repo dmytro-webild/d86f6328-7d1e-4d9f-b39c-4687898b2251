@@ -85,7 +85,7 @@ export default function HomePage() {
           items={[
             {
               title: "Panoramic Fusion",
-              description: "Innovative culinary creations evaluated by expert food critics.",
+              description: "Panoramic culinary creations evaluated by expert food critics.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3Nrgy9ICTuFv0EfbFn5kAm3PXPd/uploaded-1798017101238-3t1hckwf.jpg?_wi=2",
               imageAlt: "Sesame-crusted tuna steak at a seaside restaurant in Malta"
             },
