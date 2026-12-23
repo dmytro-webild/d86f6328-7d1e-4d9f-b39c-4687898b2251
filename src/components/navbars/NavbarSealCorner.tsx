@@ -44,9 +44,9 @@ const NavbarSealCorner = ({
         transition={{ duration: 0.8, delay }}
         className="pointer-events-none fixed inset-0 z-50 text-foreground"
       >
-        <a href="#" aria-label={brand} className="pointer-events-auto absolute left-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] block size-[4.5rem]">
+        <a href="#" aria-label={brand} className="pointer-events-auto absolute left-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] block size-[4.5rem] rounded-full overflow-hidden">
           {logoSrc ? (
-            <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="size-full object-contain object-left" />
+            <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="size-full rounded-full object-cover object-center" />
           ) : (
             <>
               <svg viewBox="0 0 100 100" fill="none" className="absolute inset-0 size-full animate-[spin_30s_linear_infinite] motion-reduce:animate-none text-foreground">
