@@ -22,7 +22,7 @@ export default function Layout() {
         <FooterPlumPhone
           brand="ReviewEats"
           phone="+1 (415) 890-2143"
-          email="hello@revieweats.com"
+          email="audrintanti@live.com"
           address={[
             "Malta"
           ]}
