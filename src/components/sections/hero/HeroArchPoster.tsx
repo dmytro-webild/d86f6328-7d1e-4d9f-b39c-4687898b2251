@@ -1,6 +1,7 @@
 import { useRef, useState, type CSSProperties, type MouseEvent } from "react";
 import { motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform, type Transition } from "motion/react";
 import { MotionMedia } from "@/components/kit/Media";
+import CursorPhotoTrail, { type CursorPhotoTrailItem } from "@/components/animation/CursorPhotoTrail";
 
 type HeroArchPosterProps = {
   title?: string;
@@ -13,6 +14,7 @@ type HeroArchPosterProps = {
   cta?: { text: string; href: string };
   intro?: boolean;
   introDelay?: number;
+  trailImages?: CursorPhotoTrailItem[];
 };
 
 const EASE_OUT: [number, number, number, number] = [0.25, 1, 0.5, 1];
@@ -48,6 +50,7 @@ const HeroArchPoster = ({
   cta = { text: "Book a stay", href: "#contact" },
   intro = true,
   introDelay = 0,
+  trailImages,
 }: HeroArchPosterProps) => {
   const reduce = useReducedMotion();
   const opening = intro && !reduce;
@@ -245,6 +248,8 @@ const HeroArchPoster = ({
             <div className="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-black/25 to-transparent" />
             <div className="absolute inset-x-0 top-full h-[10%] bg-black/25" />
           </motion.div>
+
+          <CursorPhotoTrail items={trailImages} containerRef={track} className="z-10" />
 
           <motion.div
             style={reduce ? undefined : { y: titleY }}
