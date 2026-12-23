@@ -27,6 +27,36 @@ export default function HomePage() {
             text: "Discover Eats",
             href: "#pricing"
           }}
+          trailImages={[
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/sizzling-steak-dinner-presentation_23-2151950817.jpg",
+              imageAlt: "sizzling steak"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/assortment-gourmet-mini-tarts-with-various-toppings_84443-87326.jpg",
+              imageAlt: "gourmet mini tarts"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/baking-delicious-pizza-with-wood-fired-oven_23-2150134253.jpg",
+              imageAlt: "wood-fired pizza"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-delicious-tacos-with-avocado_23-2152026865.jpg",
+              imageAlt: "delicious tacos"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/fettuccine-pasta-with-black-truffle-slices-dark-marble-background_84443-94449.jpg",
+              imageAlt: "truffle pasta"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/salmon-sushi_74190-2646.jpg",
+              imageAlt: "salmon sushi"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/fried-meatball-with-topped-with-white-cheese-with-herbs_141793-1185.jpg",
+              imageAlt: "gourmet meatball"
+            }
+          ]}
         />
       </div>
 
