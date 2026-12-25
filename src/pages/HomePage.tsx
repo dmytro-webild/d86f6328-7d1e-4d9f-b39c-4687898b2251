@@ -140,15 +140,16 @@ export default function HomePage() {
                 },
                 {
                   label: "Rating",
-                  value: "70 / 100"
+                  value: "90 / 100"
                 },
                 {
                   label: "Atmosphere",
                   value: "Elegant"
                 }
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/grilled-beef-steak-with-asparagus-roasted-vegetables_84443-94484.jpg",
-              imageAlt: "Grilled Beef Steak with Asparagus and Roasted Vegetables",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Nrgy9ICTuFv0EfbFn5kAm3PXPd/uploaded-1798180496342-nshvc5nm.jpg",
+              imageAlt: "Gourmet lobster burger served with fries",
+              imageClassName: "-rotate-90 scale-125",
               cta: {
                 text: "Read review",
                 href: "#testimonial"
