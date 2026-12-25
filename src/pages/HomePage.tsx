@@ -246,7 +246,7 @@ export default function HomePage() {
             },
             {
               title: "Can I suggest a place to review?",
-              description: "Yes! Use our contact form to submit recommendations."
+              description: "Yes! Use our contact form to submit recommendations. Or else, send a direct e-mail to audrintanti@live.com."
             },
             {
               title: "Are your reviews unbiased?",
