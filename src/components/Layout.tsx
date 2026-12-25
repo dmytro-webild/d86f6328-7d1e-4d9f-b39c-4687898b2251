@@ -25,7 +25,7 @@ export default function Layout() {
           address={[
             {
               text: "Malta",
-              href: "https://www.visitmalta.com/"
+              href: "https://www.google.com/maps/place/Malta/@35.9352615,14.2959503,12z/data=!3m1!4b1!4m6!3m5!1s0x130e45281d8647c5:0xf582d86136be4239!8m2!3d35.937496!4d14.375416!16zL20vMDR2M3E?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
             }
           ]}
           columns={[
