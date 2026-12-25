@@ -12,6 +12,7 @@ export default function Layout() {
             text: "Explore Reviews",
             href: "#pricing"
           }}
+          email="audrintanti@live.com"
           logoSrc="https://storage.googleapis.com/webild/users/user_3Nrgy9ICTuFv0EfbFn5kAm3PXPd/uploaded-1798012928536-rk45bj3n.png"
         />
       </header>

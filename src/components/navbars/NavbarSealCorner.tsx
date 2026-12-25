@@ -14,6 +14,7 @@ type NavbarSealCornerProps = {
   menuText?: string;
   closeText?: string;
   delay?: number;
+  email?: string;
 };
 
 const EASE_OUT: [number, number, number, number] = [0.25, 1, 0.5, 1];
@@ -26,6 +27,7 @@ const NavbarSealCorner = ({
   menuText = "Menu",
   closeText = "Close",
   delay = 2.2,
+  email = "audrintanti@live.com",
 }: NavbarSealCornerProps) => {
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
@@ -86,23 +88,34 @@ const NavbarSealCorner = ({
         transition={{ duration: 0.8, delay }}
         className="pointer-events-none fixed inset-0 z-50 text-white mix-blend-difference"
       >
-        <div className="pointer-events-auto absolute right-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex h-[4.5rem] items-center gap-[0.75rem]">
-          {cta && (
-            <a href={cta.href} className="flex h-[2.75rem] items-center whitespace-nowrap rounded-full border border-current px-[1.25rem] text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] transition-opacity duration-300 hover:opacity-70">
-              {cta.text}
-            </a>
-          )}
-          {navItems.length > 0 && (
-            <button
-              type="button"
-              aria-expanded={open}
-              aria-label={open ? closeText : menuText}
-              onClick={() => setOpen((v) => !v)}
-              className="flex size-[2.75rem] flex-col items-center justify-center gap-[0.3rem] rounded-full border border-current lg:hidden"
+        <div className="pointer-events-auto absolute right-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex flex-col items-center">
+          <div className="flex h-[2.75rem] items-center gap-[0.75rem]">
+            {cta && (
+              <a href={cta.href} className="flex h-[2.75rem] items-center whitespace-nowrap rounded-full border border-current px-[1.25rem] text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] transition-opacity duration-300 hover:opacity-70">
+                {cta.text}
+              </a>
+            )}
+            {navItems.length > 0 && (
+              <button
+                type="button"
+                aria-expanded={open}
+                aria-label={open ? closeText : menuText}
+                onClick={() => setOpen((v) => !v)}
+                className="flex size-[2.75rem] flex-col items-center justify-center gap-[0.3rem] rounded-full border border-current lg:hidden"
+              >
+                <div aria-hidden="true" className="h-px w-[1rem] bg-current" />
+                <div aria-hidden="true" className="h-px w-[1rem] bg-current" />
+              </button>
+            )}
+          </div>
+          {email && (
+            <motion.a
+              href={email.startsWith("mailto:") ? email : `mailto:${email}`}
+              style={{ opacity: textOpacity }}
+              className="mt-1 text-[length:var(--text-label)] text-white italic tracking-normal text-center whitespace-nowrap hover:underline transition-opacity duration-300"
             >
-              <div aria-hidden="true" className="h-px w-[1rem] bg-current" />
-              <div aria-hidden="true" className="h-px w-[1rem] bg-current" />
-            </button>
+              {email}
+            </motion.a>
           )}
         </div>
 
