@@ -32,7 +32,7 @@ const EASE_OUT: [number, number, number, number] = [0.25, 1, 0.5, 1];
 
 const FooterPlumPhone = ({
   phone,
-  email = "audrintanti@live.com",
+  email = "audrintanti@gmail.com",
   address = ["Malta"],
   columns = defaultColumns,
   legal = "Villa Solenne. All rights reserved.",

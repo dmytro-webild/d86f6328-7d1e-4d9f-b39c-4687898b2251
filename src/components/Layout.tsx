@@ -12,7 +12,7 @@ export default function Layout() {
             text: "Explore Reviews",
             href: "#pricing"
           }}
-          email="audrintanti@live.com"
+          email="audrintanti@gmail.com"
           logoSrc="https://storage.googleapis.com/webild/users/user_3Nrgy9ICTuFv0EfbFn5kAm3PXPd/uploaded-1798012928536-rk45bj3n.png"
         />
       </header>
@@ -22,7 +22,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterPlumPhone
           brand="ReviewEats"
-          email="audrintanti@live.com"
+          email="audrintanti@gmail.com"
           address={[
             {
               text: "Malta",
