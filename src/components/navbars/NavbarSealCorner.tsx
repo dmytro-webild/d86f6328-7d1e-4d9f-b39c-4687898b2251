@@ -44,30 +44,35 @@ const NavbarSealCorner = ({
         transition={{ duration: 0.8, delay }}
         className="pointer-events-none fixed inset-0 z-50 text-foreground"
       >
-        <a href="#" aria-label={brand} className="pointer-events-auto absolute left-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] block size-[4.5rem] rounded-full overflow-hidden">
-          {logoSrc ? (
-            <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="size-full rounded-full object-cover object-center" />
-          ) : (
-            <>
-              <svg viewBox="0 0 100 100" fill="none" className="absolute inset-0 size-full animate-[spin_30s_linear_infinite] motion-reduce:animate-none text-foreground">
-                <defs>
-                  <path id={ringId} d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0" />
-                </defs>
-                <text fill="currentColor" className="text-[length:var(--text-label)] uppercase tracking-[0.3em]">
-                  <textPath href={`#${ringId}`} textLength="236">
-                    {ring}
-                  </textPath>
-                </text>
-              </svg>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1} className="absolute left-1/2 top-1/2 size-[1.25rem] -translate-x-1/2 -translate-y-1/2 text-foreground">
-                {[0, 45, 90, 135].map((deg) => (
-                  <path key={deg} d="M12 1 V23" transform={`rotate(${deg} 12 12)`} />
-                ))}
-                <circle cx="12" cy="12" r="3.2" />
-              </svg>
-            </>
-          )}
-        </a>
+        <div className="pointer-events-auto absolute left-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex flex-col items-center">
+          <a href="#" aria-label={brand} className="block size-[4.5rem] rounded-full overflow-hidden">
+            {logoSrc ? (
+              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="size-full rounded-full object-cover object-center" />
+            ) : (
+              <>
+                <svg viewBox="0 0 100 100" fill="none" className="absolute inset-0 size-full animate-[spin_30s_linear_infinite] motion-reduce:animate-none text-foreground">
+                  <defs>
+                    <path id={ringId} d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0" />
+                  </defs>
+                  <text fill="currentColor" className="text-[length:var(--text-label)] uppercase tracking-[0.3em]">
+                    <textPath href={`#${ringId}`} textLength="236">
+                      {ring}
+                    </textPath>
+                  </text>
+                </svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1} className="absolute left-1/2 top-1/2 size-[1.25rem] -translate-x-1/2 -translate-y-1/2 text-foreground">
+                  {[0, 45, 90, 135].map((deg) => (
+                    <path key={deg} d="M12 1 V23" transform={`rotate(${deg} 12 12)`} />
+                  ))}
+                  <circle cx="12" cy="12" r="3.2" />
+                </svg>
+              </>
+            )}
+          </a>
+          <p className="mt-1 text-[length:var(--text-small)] italic tracking-normal text-center whitespace-nowrap">
+            by Audrin Tanti
+          </p>
+        </div>
       </motion.div>
 
       <motion.nav
