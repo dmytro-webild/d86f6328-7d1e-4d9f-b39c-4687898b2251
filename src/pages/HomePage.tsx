@@ -158,7 +158,7 @@ export default function HomePage() {
               name: "Pasta Dreams",
               price: "€€",
               period: "per person",
-              description: "Authentic handmade pasta crafted with seafood.",
+              description: "Exquisite pasta crafted with seafood.",
               specs: [
                 {
                   label: "Cuisine",
