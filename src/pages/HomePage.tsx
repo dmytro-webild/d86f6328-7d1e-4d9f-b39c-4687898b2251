@@ -246,7 +246,15 @@ export default function HomePage() {
             },
             {
               title: "Can I suggest a place to review?",
-              description: "Yes! Use our contact form to submit recommendations. Or else, send a direct e-mail to audrintanti@live.com."
+              description: (
+                <>
+                  Yes! Use our contact form to submit recommendations. Or else, send a direct e-mail to{" "}
+                  <a href="mailto:audrintanti@gmail.com" className="underline hover:opacity-80">
+                    audrintanti@gmail.com
+                  </a>
+                  .
+                </>
+              )
             },
             {
               title: "Are your reviews unbiased?",

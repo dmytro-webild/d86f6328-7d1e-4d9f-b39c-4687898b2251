@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react";
+import { useId, useRef, useState, type ReactNode } from "react";
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform, type MotionValue } from "motion/react";
 import { scrollRange } from "@/components/kit/kitMotion";
 import { clsx, type ClassValue } from "clsx";
@@ -7,7 +7,7 @@ import EraTitle from "@/components/kit/EraTitle";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type Faq = { title: string; description: string };
+type Faq = { title: string; description: ReactNode };
 
 type FaqPlusAccordionProps = {
   title?: string;
