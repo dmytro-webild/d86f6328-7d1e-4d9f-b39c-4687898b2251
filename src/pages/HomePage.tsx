@@ -158,15 +158,15 @@ export default function HomePage() {
               name: "Pasta Dreams",
               price: "€€",
               period: "per person",
-              description: "Authentic handmade pasta crafted with herbs.",
+              description: "Authentic handmade pasta crafted with seafood.",
               specs: [
                 {
                   label: "Cuisine",
-                  value: "Italian"
+                  value: "Pasta"
                 },
                 {
                   label: "Rating",
-                  value: "4.8 / 5.0"
+                  value: "85 / 100"
                 },
                 {
                   label: "Atmosphere",
