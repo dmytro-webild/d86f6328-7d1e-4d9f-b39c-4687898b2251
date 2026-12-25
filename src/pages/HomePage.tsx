@@ -173,8 +173,8 @@ export default function HomePage() {
                   value: "Cozy Bistro"
                 }
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/fettuccine-pasta-with-black-truffle-slices-dark-marble-background_84443-94449.jpg?_wi=2",
-              imageAlt: "Fettuccine pasta with black truffle slices on a dark marble background",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Nrgy9ICTuFv0EfbFn5kAm3PXPd/uploaded-1798176209894-nodqgrv0.png",
+              imageAlt: "Gourmet lobster pasta served at Azure Bistro",
               cta: {
                 text: "Read review",
                 href: "#testimonial"
