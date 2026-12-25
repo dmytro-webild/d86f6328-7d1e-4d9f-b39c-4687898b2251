@@ -250,7 +250,7 @@ export default function HomePage() {
             },
             {
               title: "Are your reviews unbiased?",
-              description: "Absolutely. We pay for our meals and maintain full independence."
+              description: "Absolutely. Our reviews are based on math and key criteria which provide an objective assessment of the food presented at that time of eating!"
             }
           ]}
           cta={{
