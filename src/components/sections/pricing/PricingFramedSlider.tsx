@@ -20,6 +20,7 @@ type Plan = {
   specs?: Spec[];
   imageSrc?: string;
   imageAlt?: string;
+  imageClassName?: string;
   cta?: { text: string; href: string };
 };
 
@@ -108,7 +109,7 @@ const PricingFramedSlider = ({
                     <div className="grid grid-cols-1 gap-[clamp(1.5rem,3vw,2.5rem)] lg:grid-cols-[1fr_minmax(0,22rem)_1fr] lg:items-end xl:grid-cols-[1fr_minmax(0,26rem)_1fr]">
                       {item.imageSrc && (
                         <div className="order-1 mx-auto flex aspect-[4/5] w-full max-w-[26rem] flex-col overflow-hidden rounded-[var(--radius-image)] lg:order-2">
-                          <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="min-h-0 w-full flex-1 object-cover" />
+                          <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className={cn("min-h-0 w-full flex-1 object-cover", item.imageClassName)} />
                         </div>
                       )}
                       <h3 className="order-2 text-center text-[length:var(--text-h1)] [overflow-wrap:anywhere] lg:order-4 lg:col-span-3">{item.name}</h3>
