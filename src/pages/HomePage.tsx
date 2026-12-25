@@ -200,8 +200,8 @@ export default function HomePage() {
                   value: "Modern Bar"
                 }
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/salmon-sushi_74190-2646.jpg?_wi=2",
-              imageAlt: "Salmon sushi",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Nrgy9ICTuFv0EfbFn5kAm3PXPd/uploaded-1798181096479-v5p2ayeb.png",
+              imageAlt: "Fresh Japanese sushi and sashimi platter with tuna, salmon, uni, and sweet shrimp",
               cta: {
                 text: "Read review",
                 href: "#testimonial"
