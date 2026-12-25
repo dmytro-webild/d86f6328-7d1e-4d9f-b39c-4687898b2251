@@ -182,7 +182,7 @@ export default function HomePage() {
             },
             {
               name: "Sushi Artistry",
-              price: "€€€",
+              price: "€€",
               period: "per person",
               description: "Fresh sushi and raw seafood made by top chefs.",
               specs: [
@@ -192,7 +192,7 @@ export default function HomePage() {
                 },
                 {
                   label: "Rating",
-                  value: "4.9 / 5.0"
+                  value: "75 / 100"
                 },
                 {
                   label: "Atmosphere",
