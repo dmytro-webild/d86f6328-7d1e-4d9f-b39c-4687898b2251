@@ -7,10 +7,12 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 type FooterLink = { text: string; href: string };
 type FooterColumn = { title: string; links: FooterLink[] };
 
+type AddressItem = string | { text: string; href: string };
+
 type FooterPlumPhoneProps = {
   phone?: string;
   email?: string;
-  address?: string[];
+  address?: AddressItem[];
   columns?: FooterColumn[];
   legal?: string;
   brand?: string;
@@ -78,11 +80,26 @@ const FooterPlumPhone = ({
         )}
         {address.length > 0 && (
           <div className="mt-6 flex flex-col gap-1">
-            {address.map((line, index) => (
-              <p key={index} className="text-[length:var(--text-small)] leading-[1.5] opacity-80">
-                {line}
-              </p>
-            ))}
+            {address.map((line, index) => {
+              if (typeof line === "object" && line !== null && "href" in line) {
+                return (
+                  <a
+                    key={index}
+                    href={line.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[length:var(--text-small)] leading-[1.5] opacity-80 hover:opacity-100 transition-opacity underline underline-offset-4"
+                  >
+                    {line.text}
+                  </a>
+                );
+              }
+              return (
+                <p key={index} className="text-[length:var(--text-small)] leading-[1.5] opacity-80">
+                  {line}
+                </p>
+              );
+            })}
           </div>
         )}
       </div>
