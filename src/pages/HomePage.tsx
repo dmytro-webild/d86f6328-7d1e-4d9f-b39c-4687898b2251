@@ -242,7 +242,7 @@ export default function HomePage() {
           items={[
             {
               title: "How do you rate restaurants?",
-              description: "We evaluate based on quality, service, ambiance, and price-to-value."
+              description: "We evaluate based on 10 key criteria, which thereafter provide a score out of 100."
             },
             {
               title: "Can I suggest a place to review?",
