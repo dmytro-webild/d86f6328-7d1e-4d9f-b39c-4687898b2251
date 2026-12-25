@@ -130,7 +130,7 @@ export default function HomePage() {
           items={[
             {
               name: "Gourmet Haven",
-              price: "€€€",
+              price: "€€",
               period: "per person",
               description: "A blend of rich flavors and modern style.",
               specs: [
@@ -140,7 +140,7 @@ export default function HomePage() {
                 },
                 {
                   label: "Rating",
-                  value: "4.9 / 5.0"
+                  value: "70 / 100"
                 },
                 {
                   label: "Atmosphere",
