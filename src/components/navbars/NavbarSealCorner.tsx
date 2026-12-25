@@ -31,7 +31,8 @@ const NavbarSealCorner = ({
   const [open, setOpen] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
   const ringId = useId();
-  const { scrollYProgress } = useScroll();
+  const { scrollY, scrollYProgress } = useScroll();
+  const textOpacity = useTransform(scrollY, [0, 40], [1, 0]);
   const percent = useTransform(scrollYProgress, (v) => String(Math.round(v * 100)).padStart(2, "0"));
   useMenuDialog(open, panelRef, () => setOpen(false));
   const ring = `${brand} · ${brand} · `;
@@ -69,9 +70,12 @@ const NavbarSealCorner = ({
               </>
             )}
           </a>
-          <p className="mt-1 text-[length:var(--text-label)] text-white italic tracking-normal text-center whitespace-nowrap">
-            by Audrin Tanti
-          </p>
+          <motion.p
+            style={{ opacity: textOpacity }}
+            className="mt-1 text-[length:var(--text-label)] text-white italic tracking-normal text-center whitespace-nowrap"
+          >
+            by{"\u00a0\u00a0"}Audrin Tanti
+          </motion.p>
         </div>
       </motion.div>
 
