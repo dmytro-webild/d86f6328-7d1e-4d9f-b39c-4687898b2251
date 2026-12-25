@@ -69,7 +69,7 @@ const NavbarSealCorner = ({
               </>
             )}
           </a>
-          <p className="mt-1 text-[length:var(--text-small)] italic tracking-normal text-center whitespace-nowrap">
+          <p className="mt-1 text-[length:var(--text-label)] text-white italic tracking-normal text-center whitespace-nowrap">
             by Audrin Tanti
           </p>
         </div>
